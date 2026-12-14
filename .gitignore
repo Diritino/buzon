@@ -1,0 +1,31 @@
+
+# Dependencias
+node_modules/
+
+# Variables de entorno y credenciales
+.env
+.env.*
+!.env.example
+credentials.json
+token.json
+*credentials*.json
+*token*.json
+
+# Archivos locales
+storage/
+uploads/
+logs/
+*.log
+
+# Archivos temporales
+.tmp/
+temp/
+.cache/
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+
+# Bases de datos locales
+.db
+*.db

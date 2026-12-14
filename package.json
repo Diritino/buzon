@@ -1,0 +1,36 @@
+{
+  "name": "buzon-ciudadano-backend",
+  "version": "1.0.0",
+  "description": "Backend Node.js para el Buzón Ciudadano del GAD Municipal San Miguel de los Bancos, con almacenamiento en Excel y Google Drive.",
+  "type": "module",
+  "main": "src/server.js",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "node --test tests/*.test.js",
+    "verify:drive": "node src/scripts/verifyGoogleDrive.js",
+    "test:e2e:drive": "node src/scripts/runPhase3Integration.js"
+  },
+  "keywords": [
+    "buzon-ciudadano",
+    "express",
+    "exceljs",
+    "google-drive",
+    "ecuador"
+  ],
+  "license": "UNLICENSED",
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "exceljs": "^4.4.0",
+    "express": "^4.21.2",
+    "express-rate-limit": "^7.5.0",
+    "googleapis": "^144.0.0",
+    "helmet": "^8.0.0",
+    "multer": "^2.5.0",
+    "uuid": "^11.1.0",
+    "zod": "^3.24.2"
+  }
+}
